@@ -19,4 +19,9 @@
 + API执行模块：API执行、统计、结果上报
 + Case管理模块：case的增删改、批量修改
 
+#### 数据库表设计
++ 用户管理模块：tdb_user tdb_role  tdb_user_role
++ 项目管理模块： tdb_project  tdb_group  tb_module tdb_project_user
++ API管理模块: tdb_api 
++ Case管理模块：tdb_case 
 ## 系统使用说明
